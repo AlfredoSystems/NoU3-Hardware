@@ -5607,6 +5607,12 @@
 		(uuid "4e3b91a6-d15b-4f56-a220-6da4e87301e3")
 	)
 	(junction
+		(at -19.05 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "516e4018-0a12-43d0-b6cf-9ca0049afd89")
+	)
+	(junction
 		(at 128.27 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5655,6 +5661,12 @@
 		(uuid "988acc82-de93-420d-b8a1-2c8182221e91")
 	)
 	(junction
+		(at -16.51 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b618256b-32a4-4dc2-9af5-0b3aca7dec0c")
+	)
+	(junction
 		(at 144.78 171.45)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5677,6 +5689,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ccd39504-8490-4e26-80a4-50fa62d44795")
+	)
+	(junction
+		(at -21.59 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e41a174f-90e1-4a80-967f-3b5883ded7d3")
 	)
 	(junction
 		(at 148.59 161.29)
@@ -5761,6 +5779,16 @@
 	(no_connect
 		(at 220.98 64.77)
 		(uuid "fe57b1f9-0515-497e-afee-a88b9f6f5533")
+	)
+	(wire
+		(pts
+			(xy -19.05 50.8) (xy -25.4 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "093f2d73-67bf-4c25-949c-b39dff956b79")
 	)
 	(wire
 		(pts
@@ -6074,6 +6102,16 @@
 	)
 	(wire
 		(pts
+			(xy -11.43 62.23) (xy -21.59 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5861b85a-1d79-4295-b98a-bb6af7207717")
+	)
+	(wire
+		(pts
 			(xy 226.06 49.53) (xy 220.98 49.53)
 		)
 		(stroke
@@ -6111,6 +6149,16 @@
 			(type default)
 		)
 		(uuid "5b9e5ee1-7775-4ddd-8435-ea06eb4a2837")
+	)
+	(wire
+		(pts
+			(xy -16.51 48.26) (xy -25.4 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ea86a1e-68fd-4839-a11d-13b25532092d")
 	)
 	(wire
 		(pts
@@ -6204,7 +6252,17 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 60.96) (xy 96.52 63.5)
+			(xy -21.59 62.23) (xy -25.4 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "741aaf70-5d13-469c-b674-05c73be935e7")
+	)
+	(wire
+		(pts
+			(xy 99.06 60.96) (xy 99.06 63.5)
 		)
 		(stroke
 			(width 0)
@@ -6254,6 +6312,16 @@
 	)
 	(wire
 		(pts
+			(xy -19.05 35.56) (xy -19.05 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "855809de-df59-4b63-93be-003aadb278c0")
+	)
+	(wire
+		(pts
 			(xy 128.27 184.15) (xy 144.78 184.15)
 		)
 		(stroke
@@ -6284,7 +6352,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 60.96) (xy 96.52 60.96)
+			(xy 113.03 60.96) (xy 99.06 60.96)
 		)
 		(stroke
 			(width 0)
@@ -6301,6 +6369,16 @@
 			(type default)
 		)
 		(uuid "90a086b0-cbda-4826-b5af-f2f08f6822cb")
+	)
+	(wire
+		(pts
+			(xy -11.43 48.26) (xy -16.51 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "962e4151-d484-4fff-9b03-9c973d680706")
 	)
 	(wire
 		(pts
@@ -6514,7 +6592,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 73.66) (xy 96.52 73.66)
+			(xy 86.36 73.66) (xy 99.06 73.66)
 		)
 		(stroke
 			(width 0)
@@ -6561,6 +6639,16 @@
 			(type default)
 		)
 		(uuid "c1058b1c-bd7e-44b2-b756-9bb06eea8267")
+	)
+	(wire
+		(pts
+			(xy -11.43 55.88) (xy -25.4 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c128f4e5-267a-4249-abdb-6255aa17539f")
 	)
 	(wire
 		(pts
@@ -6644,6 +6732,16 @@
 	)
 	(wire
 		(pts
+			(xy -21.59 35.56) (xy -21.59 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da691af1-a078-4bf8-b418-8d8daf28f910")
+	)
+	(wire
+		(pts
 			(xy 234.95 134.62) (xy 242.57 134.62)
 		)
 		(stroke
@@ -6684,6 +6782,16 @@
 	)
 	(wire
 		(pts
+			(xy -19.05 50.8) (xy -11.43 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e55c3374-3636-4bda-9545-47b631e5df96")
+	)
+	(wire
+		(pts
 			(xy 228.6 57.15) (xy 231.14 57.15)
 		)
 		(stroke
@@ -6714,6 +6822,16 @@
 	)
 	(wire
 		(pts
+			(xy -16.51 35.56) (xy -16.51 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec19b518-5b95-42f1-a09d-769593057d5d")
+	)
+	(wire
+		(pts
 			(xy 278.13 102.87) (xy 273.05 102.87)
 		)
 		(stroke
@@ -6741,6 +6859,16 @@
 			(type default)
 		)
 		(uuid "f59a6f7a-5ddf-4d6f-9583-f0a488f05100")
+	)
+	(wire
+		(pts
+			(xy -11.43 58.42) (xy -25.4 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb27c85b-4a77-4f24-b443-c975133c90d8")
 	)
 	(wire
 		(pts
@@ -7724,7 +7852,7 @@
 	)
 	(global_label "MOTOR_PYB_SWDIO"
 		(shape input)
-		(at -25.4 58.42 0)
+		(at -11.43 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7734,7 +7862,7 @@
 		)
 		(uuid "0acf7555-388f-46c6-bf05-e9f43fd02082")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at -5.1076 58.42 0)
+			(at 8.8624 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7844,7 +7972,7 @@
 	)
 	(global_label "MOTOR_PY_NRST"
 		(shape input)
-		(at -25.4 62.23 0)
+		(at -11.43 62.23 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7854,7 +7982,7 @@
 		)
 		(uuid "33627011-afd1-4398-8710-afa6ff4bfa29")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at -5.1076 62.23 0)
+			(at 8.8624 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7868,7 +7996,7 @@
 	)
 	(global_label "MOTOR_PYA_SWDIO"
 		(shape input)
-		(at -25.4 50.8 0)
+		(at -11.43 50.8 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7878,7 +8006,7 @@
 		)
 		(uuid "37ddd83e-0d3e-41b2-bc39-ef8c6ed344a7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at -5.1076 50.8 0)
+			(at 8.8624 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8060,7 +8188,7 @@
 	)
 	(global_label "MOTOR_PYA_SWCLK"
 		(shape input)
-		(at -25.4 48.26 0)
+		(at -11.43 48.26 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8070,7 +8198,7 @@
 		)
 		(uuid "6eaf1cb6-1180-475b-928f-26e12cb211fa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at -5.1076 48.26 0)
+			(at 8.8624 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8444,7 +8572,7 @@
 	)
 	(global_label "MOTOR_PYB_SWCLK"
 		(shape input)
-		(at -25.4 55.88 0)
+		(at -11.43 55.88 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8454,7 +8582,7 @@
 		)
 		(uuid "cd5b2250-729f-4c7e-beaa-dc8b05005a84")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at -5.1076 55.88 0)
+			(at 8.8624 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8761,6 +8889,95 @@
 			(project "NoU3"
 				(path "/e83aa78a-7ee8-4825-a22a-a2646798082a"
 					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at -21.59 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "060e1a38-9c14-4be8-9292-29624168e438")
+		(property "Reference" "TP3"
+			(at -22.86 36.83 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "NRST"
+			(at -21.59 30.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "AlfredoFootprints:PogoPad1"
+			(at -16.51 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -16.51 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -21.59 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at -21.59 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c6901b29-53c8-4297-b5e0-7ddc9cc595cf")
+		)
+		(instances
+			(project "NoU3"
+				(path "/e83aa78a-7ee8-4825-a22a-a2646798082a"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -9498,7 +9715,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 96.52 68.58 90)
+		(at 99.06 68.58 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -9509,7 +9726,7 @@
 		(dnp no)
 		(uuid "219a1062-aec1-49f6-a1f3-c7bef3007b65")
 		(property "Reference" "SW2"
-			(at 92.71 69.85 90)
+			(at 95.25 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9518,8 +9735,8 @@
 				)
 			)
 		)
-		(property "Value" "boot"
-			(at 92.71 66.04 90)
+		(property "Value" "TS-1088"
+			(at 92.964 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9529,7 +9746,7 @@
 			)
 		)
 		(property "Footprint" "AlfredoFootprints:Button_SKRKAEE020"
-			(at 91.44 68.58 0)
+			(at 93.98 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9539,8 +9756,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/ALPSALPINE-SKRKAEE020/C115357"
-			(at 91.44 68.58 0)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C720477.html"
+			(at 93.98 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9551,7 +9768,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 96.52 68.58 0)
+			(at 99.06 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9561,8 +9778,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C115357"
-			(at 96.52 68.58 0)
+		(property "LCSC" "C720477"
+			(at 99.06 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9956,7 +10173,7 @@
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "38a8651b-36a6-409b-84bc-7e4e99ef2a09")
 		(property "Reference" "JP1"
@@ -10508,9 +10725,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "3bbacb77-e63a-4b66-8c4f-db5a81e68cd5")
 		(property "Reference" "TP1"
@@ -11715,9 +11932,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "6593e991-9ae3-418a-acc9-eab4dfd9c762")
 		(property "Reference" "TP20"
@@ -12495,9 +12712,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "990d8f57-14c1-4a12-be7a-2160d18646b3")
 		(property "Reference" "TP2"
@@ -12733,6 +12950,95 @@
 			(project "NoU3"
 				(path "/e83aa78a-7ee8-4825-a22a-a2646798082a"
 					(reference "U17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at -19.05 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "9e4b3d47-98cb-49a0-bea3-94df17dcb597")
+		(property "Reference" "TP4"
+			(at -20.32 36.83 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SWD"
+			(at -19.05 30.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "AlfredoFootprints:PogoPad1"
+			(at -13.97 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -13.97 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -19.05 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at -19.05 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a50ebf0a-24be-4dd9-8f05-c99fc31c7221")
+		)
+		(instances
+			(project "NoU3"
+				(path "/e83aa78a-7ee8-4825-a22a-a2646798082a"
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -13518,6 +13824,95 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at -16.51 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "c3bced7e-71d5-4c6b-aa66-cbd7e950b418")
+		(property "Reference" "TP5"
+			(at -17.78 36.83 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SWC"
+			(at -16.51 30.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "AlfredoFootprints:PogoPad1"
+			(at -11.43 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -11.43 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -16.51 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at -16.51 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f417ba84-21ff-4e17-8725-7e4b30a46f03")
+		)
+		(instances
+			(project "NoU3"
+				(path "/e83aa78a-7ee8-4825-a22a-a2646798082a"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "AlfredoSymbols:ServoPorts_2x3")
 		(at 255.27 137.16 0)
 		(unit 1)
@@ -14084,8 +14479,8 @@
 				)
 			)
 		)
-		(property "Value" "reset"
-			(at 72.39 58.42 90)
+		(property "Value" "TS-1088"
+			(at 70.104 59.436 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14105,7 +14500,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/ALPSALPINE-SKRKAEE020/C115357"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C720477.html"
 			(at 71.12 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -14127,7 +14522,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C115357"
+		(property "LCSC" "C720477"
 			(at 76.2 60.96 0)
 			(hide yes)
 			(show_name no)
