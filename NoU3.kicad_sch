@@ -3488,7 +3488,7 @@
 					)
 				)
 			)
-			(property "Footprint" "RF_Module:ESP32-S2-MINI-1"
+			(property "Footprint" "AlfredoFootprints:ESP32-S3-MINI-1"
 				(at 15.24 -29.21 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10471,7 +10471,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-S2-MINI-1"
+		(property "Footprint" "AlfredoFootprints:ESP32-S3-MINI-1"
 			(at 143.51 110.49 0)
 			(hide yes)
 			(show_name no)
