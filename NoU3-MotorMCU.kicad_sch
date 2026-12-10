@@ -1447,6 +1447,42 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "COM_L"
+		(exclude_from_sim no)
+		(at 91.44 119.634 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "0503c91e-b074-42dc-821b-45c76b1e4fef")
+	)
+	(text "COM_L"
+		(exclude_from_sim no)
+		(at 91.186 117.348 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "242fcb88-000e-447c-ab19-cdb60a7ed393")
+	)
+	(text "COM_L"
+		(exclude_from_sim no)
+		(at 143.002 119.634 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "271904a6-36fb-4a62-8685-39a05fbdd9f3")
+	)
 	(text "locked"
 		(exclude_from_sim no)
 		(at 64.008 106.68 0)
@@ -1498,7 +1534,7 @@
 		(uuid "15b5b44f-d18d-4838-3e02-ed7f3af26b57")
 	)
 	(no_connect
-		(at 96.52 127)
+		(at 137.16 119.38)
 		(uuid "2003f735-a91b-43df-b184-af79ff64a1a7")
 	)
 	(no_connect
@@ -1832,12 +1868,12 @@
 	)
 	(hierarchical_label "MOTOR_ENCODER_2A"
 		(shape input)
-		(at 137.16 119.38 0)
+		(at 96.52 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "53c3069a-f158-43b1-899b-bac078adf9da")
 	)
